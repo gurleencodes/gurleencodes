@@ -42,6 +42,4 @@ Technologies used across my projects and coursework.
 
 - [xv6: User Stack & Virtual Memory](https://github.com/gurleencodes/xv6-project3)¹ — C and x86 operating systems coursework exploring stack layout, fork copying, and page-fault handling.
 - [Machine Learning Foundations Labs](https://github.com/gurleencodes/BTT-ML-Labs)¹ — Python exercises in data analysis, classification, and model evaluation.
-- [Unity Game Project](https://github.com/gurleencodes/myUnityGame)¹ — Early project placeholder; source and a playable demo are not yet published.
-
-¹ Private repository; access is required to view it.
+- [Unity Game Project](https://github.com/gurleencodes/myUnityGame)¹ — a playable demo is published and ready to play beginning to end. 
